@@ -1,3 +1,25 @@
+/welcome-to-my-blog:
+  design: welcome
+  photo_markup: '<img src="../images/bridge.jpg" alt="you are loved" style="width: 1200px; display: block; margin-left: 0;">'
+/reinvention:
+  design: clarity
+  photo_markup: '<img src="../images/sun and trees.jpg" alt="you are loved" style="width: 1200px; display: block; margin-left: 0;">'
+/myth-of-motivation:
+  design: momentum
+  photo_markup: '<img src="../images/sun.jpg" alt="jump" style="width: 1200px; display: block; margin-left: 0;">'
+/the-hybrid-athlete-building-a-body-thats-hard-to-kill:
+  design: strength
+  photo_markup: '<img src="../images/hybrid-af.jpeg" alt="power">'
+/the-physics-of-fat-loss-precision-over-extremes:
+  design: precision
+  photo_markup: '<img src="../images/redwoods.jpg" alt="jump">'
+/the-energy-equation-fuel-focus-and-longevity:
+  design: energy
+  photo_markup: '<img src="../images/ojai.jpg" alt="jump">'
 /wim-hof-breathing:
   design: breath
   photo_markup: '<img src="../images/banff.jpg" alt="power">'
+/from-zero-to-an-ai-powered-dev-workstation:
+  design: workstation
+/how-to-publish-a-website-with-codex:
+  design: website
