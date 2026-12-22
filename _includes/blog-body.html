@@ -1,7 +1,8 @@
 {%- assign entry_url = include.entry.url -%}
 {%- assign art = site.data.blog_art[entry_url] -%}
 {%- if art.photo_markup and art.photo_markup != empty -%}
-  {{ include.body | replace: art.photo_markup, '' }}
+  {%- assign xhtml_photo = art.photo_markup | replace: '>', ' />' -%}
+  {{ include.body | replace: art.photo_markup, '' | replace: xhtml_photo, '' }}
 {%- else -%}
   {{ include.body }}
 {%- endif -%}
