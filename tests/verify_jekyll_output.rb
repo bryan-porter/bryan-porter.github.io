@@ -21,6 +21,7 @@ puts "Verified sitemap.xml and robots.txt"
 require "yaml"
 
 art = YAML.safe_load_file(File.expand_path("../_data/blog_art.yml", __dir__))
+abort "Expected all nine blog designs" unless art.length >= 9 && art.values.map { |entry| entry["design"] }.uniq.length >= 9
 pages = [File.join(site_directory, "index.html")] +
         Dir.glob(File.join(site_directory, "page*", "index.html"))
 homepage_html = pages.map { |path| File.read(path, encoding: "UTF-8") }.join("\n")
