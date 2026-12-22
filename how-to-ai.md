@@ -6,7 +6,7 @@ permalink: /how-to-ai/
 
 Practical guides and prompts for using AI in everyday work.
 
-{% assign guides = site.posts | where: "category", "how-to-ai" %}
+{% assign guides = site.categories["how-to-ai"] %}
 {% for guide in guides %}
 ## [{{ guide.title }}]({{ guide.url | relative_url }})
 

@@ -4,7 +4,7 @@ title: "How to Publish a Website with Codex"
 description: "A beginner's guide to using computer use to buy a domain, set up GitHub and publish with Vercel."
 date: 2026-12-21 10:00:00 -0600
 tags: [how-to-ai, codex, websites]
-category: how-to-ai
+categories: [how-to-ai]
 ---
 
 Already have a website idea and design? Here is how to use Codex to handle the logistics of getting it online.
@@ -19,7 +19,11 @@ Open the in-app browser, go to [Cloudflare](https://dash.cloudflare.com/) and lo
 
 **Copy this prompt**
 
-> Use computer use to help me find a domain name for my website. Ask me what the website is about, brainstorm 10 names, and check their availability in Cloudflare. Show me the available names and prices. Do not purchase anything yet.
+<div class="prompt-box" data-prompt-box>
+<pre><code>Use computer use to help me find a domain name for my website. Ask me what the website is about, brainstorm 10 names, and check their availability in Cloudflare. Show me the available names and prices. Do not purchase anything yet.</code></pre>
+<button type="button" class="copy-prompt" hidden>Copy prompt</button>
+<span class="copy-status" role="status" aria-live="polite"></span>
+</div>
 
 ## 2. Buy the domain
 
@@ -34,7 +38,11 @@ Open [GitHub](https://github.com/) and log in or create an account.
 
 **Copy this prompt**
 
-> Create a private GitHub repository for my website. Create a local project folder under Documents/my-projects, connect it to GitHub, and set up Git. Handle the setup for me. Ask me to log in if needed.
+<div class="prompt-box" data-prompt-box>
+<pre><code>Create a private GitHub repository for my website. Create a local project folder under Documents/my-projects, connect it to GitHub, and set up Git. Handle the setup for me. Ask me to log in if needed.</code></pre>
+<button type="button" class="copy-prompt" hidden>Copy prompt</button>
+<span class="copy-status" role="status" aria-live="polite"></span>
+</div>
 
 ## 4. Add the project to Codex
 
@@ -44,7 +52,11 @@ Open [GitHub](https://github.com/) and log in or create an account.
 
 **Copy this prompt**
 
-> Check that this project uses the correct local folder and is connected to GitHub.
+<div class="prompt-box" data-prompt-box>
+<pre><code>Check that this project uses the correct local folder and is connected to GitHub.</code></pre>
+<button type="button" class="copy-prompt" hidden>Copy prompt</button>
+<span class="copy-status" role="status" aria-live="polite"></span>
+</div>
 
 ## 5. Add your finished website
 
@@ -52,7 +64,11 @@ Give Codex the finished website files from your separate design process.
 
 **Copy this prompt**
 
-> Put my finished website files in this project. Install the required dependencies, run the website locally, test that it opens, and save the working files to GitHub.
+<div class="prompt-box" data-prompt-box>
+<pre><code>Put my finished website files in this project. Install the required dependencies, run the website locally, test that it opens, and save the working files to GitHub.</code></pre>
+<button type="button" class="copy-prompt" hidden>Copy prompt</button>
+<span class="copy-status" role="status" aria-live="polite"></span>
+</div>
 
 ## 6. Publish with Vercel
 
@@ -60,13 +76,21 @@ Open [Vercel](https://vercel.com/) and log in with GitHub. Approve access to the
 
 **Copy this prompt**
 
-> Use computer use to connect my GitHub repository to Vercel. Import the project, check the settings, and deploy my website. Give me the temporary website link when it is ready.
+<div class="prompt-box" data-prompt-box>
+<pre><code>Use computer use to connect my GitHub repository to Vercel. Import the project, check the settings, and deploy my website. Give me the temporary website link when it is ready.</code></pre>
+<button type="button" class="copy-prompt" hidden>Copy prompt</button>
+<span class="copy-status" role="status" aria-live="polite"></span>
+</div>
 
 ## 7. Connect your domain
 
 **Copy this prompt**
 
-> Connect my purchased Cloudflare domain to my Vercel website. Add the domain and www version in Vercel, then update the required DNS records in Cloudflare. Verify that HTTPS works and tell me when the website is live.
+<div class="prompt-box" data-prompt-box>
+<pre><code>Connect my purchased Cloudflare domain to my Vercel website. Add the domain and www version in Vercel, then update the required DNS records in Cloudflare. Verify that HTTPS works and tell me when the website is live.</code></pre>
+<button type="button" class="copy-prompt" hidden>Copy prompt</button>
+<span class="copy-status" role="status" aria-live="polite"></span>
+</div>
 
 Log in again if prompted.
 
@@ -74,7 +98,11 @@ Log in again if prompted.
 
 **Copy this prompt**
 
-> Open my live website and test the homepage, navigation, links, and mobile layout. Check that both the domain and www address work over HTTPS. Report any problems and fix them where possible.
+<div class="prompt-box" data-prompt-box>
+<pre><code>Open my live website and test the homepage, navigation, links, and mobile layout. Check that both the domain and www address work over HTTPS. Report any problems and fix them where possible.</code></pre>
+<button type="button" class="copy-prompt" hidden>Copy prompt</button>
+<span class="copy-status" role="status" aria-live="polite"></span>
+</div>
 
 Open the link and review the site before sharing it.
 
@@ -82,6 +110,10 @@ Open the link and review the site before sharing it.
 
 Open the project in Codex and describe your changes.
 
-> Make the changes I describe, test them locally, save them to GitHub, and publish the updated website through Vercel.
+<div class="prompt-box" data-prompt-box>
+<pre><code>Make the changes I describe, test them locally, save them to GitHub, and publish the updated website through Vercel.</code></pre>
+<button type="button" class="copy-prompt" hidden>Copy prompt</button>
+<span class="copy-status" role="status" aria-live="polite"></span>
+</div>
 
 Keep passwords, verification codes and payments in your own hands.

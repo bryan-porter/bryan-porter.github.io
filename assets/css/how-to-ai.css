@@ -1,0 +1,40 @@
+.prompt-box {
+  margin: 1.5rem 0;
+  padding: 1rem;
+  border: 1px solid #cbd0d6;
+  border-radius: 6px;
+  background: rgba(127, 127, 127, .07);
+}
+.prompt-box pre {
+  margin: 0 0 .75rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: inherit;
+}
+.prompt-box code { font: inherit; color: inherit; background: transparent; padding: 0; }
+.prompt-box .copy-prompt {
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  padding: .35rem .7rem;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  font-size: .85em;
+  cursor: pointer;
+}
+.prompt-box .copy-prompt[hidden] { display: none; }
+.prompt-box .copy-prompt:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.copy-status { margin-left: .5rem; font-size: .85em; }
+.milestone-callout {
+  margin: 2rem 0;
+  padding: 1rem;
+  border: 1px solid #a2aab4;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.post-content .prompt-box pre,
+.post-content .prompt-box pre code { color: inherit; }
