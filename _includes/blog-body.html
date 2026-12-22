@@ -1,0 +1,7 @@
+{%- assign entry_url = include.entry.url -%}
+{%- assign art = site.data.blog_art[entry_url] -%}
+{%- if art.photo_markup and art.photo_markup != empty -%}
+  {{ include.body | replace: art.photo_markup, '' }}
+{%- else -%}
+  {{ include.body }}
+{%- endif -%}

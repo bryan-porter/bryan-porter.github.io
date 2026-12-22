@@ -1,0 +1,26 @@
+.homepage-photos {
+  margin: 0 0 2rem;
+}
+.homepage-photos-frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #e7e5e4;
+  isolation: isolate;
+}
+.homepage-photos-frame img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1.6s ease-in-out;
+}
+.homepage-photos-frame img.is-current { opacity: 1; }
+.blog-art { display: block; width: 100%; height: auto; border-radius: 8px; }
+.blog-art-link { display: block; margin: 1.25rem 0; }
+@media (prefers-reduced-motion: reduce) {
+  .homepage-photos-frame img { transition: none; }
+}
