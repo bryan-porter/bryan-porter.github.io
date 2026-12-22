@@ -30,6 +30,8 @@ google_analytics: "G-LBNW0D6TMG"
 navigation:
   - text: Home
     url: /
+  - text: How to AI
+    url: /how-to-ai/
   - text: About
     url: /about/
 
